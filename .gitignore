@@ -1,0 +1,21 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+
+# OneDrive / sync artifacts
+*.tmp
+~$*
+
+# Editors
+.vscode/
+.idea/
+
+# Rendered figures produced while testing the visualizer
+*.png
+!docs/**/*.png
+
+# If you edit the skill in place instead of copying it to ~/.claude,
+# uncomment the line below so your vault path stays out of the repo.
+# teach/config.md
